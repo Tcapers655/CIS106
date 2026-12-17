@@ -1,0 +1,32 @@
+> creates a file or replaces its existing contents. (or touch)
+ >> adds information to the bottom of an existing file.
+ cat allows you to view file content
+ ls lists files and directories.
+ -l displays them in long format.
+ -A includes hidden files but excludes . and ...
+ ~ represents your home directory.
+ ls -lA	Long listing, including hidden entries
+grep	Searches and filters text
+grep -v	Excludes matching lines
+grep '^d'	Selects directory entries
+wc -l	Counts lines
+\|	Sends output to another command
+>>	Appends output to a file
+tail -n 10	Displays the last 10 lines
+awk	Reads and extracts information from text
+-F:	Uses a colon as the field separator
+$1	First field
+$2	Second field
+$NF	Last field
+print	Displays selected information
+grep	Searches for matching text
+|	Connects commands
+ sed edits text.
+- s means substitute (replace).
+ g means replace every occurrence on each line.
+ > saves the result into honda2.csv.
+ awk processes the file.
+ -F, tells awk that commas separate the fields.
+ NR > 1 skips the first line.
+ $1, $3, and $5 select the three fields.
+ "  ,  " places spaces around the commas.
