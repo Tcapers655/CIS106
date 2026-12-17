@@ -7,9 +7,9 @@
 
 ### Screenshot 1 
 
-![ss1](cloud-computing-website/ss1.png)
+![ss1](images/ss1.png)
 
 ### Screenshot 2 
-![ss2](cloud-computing-website/ss2.png)
+![ss2](images/ss2.png)
 
 
